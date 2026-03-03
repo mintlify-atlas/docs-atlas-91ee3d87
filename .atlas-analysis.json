@@ -1,0 +1,275 @@
+{
+  "projectType": "data-platform",
+  "projectName": "Spice.ai",
+  "projectDescription": "A portable SQL query and AI compute engine, written in Rust, for data-grounded applications and AI agents.",
+  "theme": "aspen",
+  "primaryColor": "#FF6B35",
+  "lightColor": "#FFD93D",
+  "darkColor": "#1E3A5F",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart",
+              "spicepods"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/spiceai",
+              "concepts/architecture",
+              "concepts/datasets",
+              "concepts/models"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/overview",
+              "features/query-federation",
+              "features/data-acceleration",
+              "features/data-ingestion",
+              "features/caching",
+              "features/cdc",
+              "features/search",
+              "features/embeddings",
+              "features/machine-learning-models",
+              "features/large-language-models",
+              "features/semantic-model",
+              "features/observability",
+              "features/distributed-query",
+              "features/web-search"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/overview",
+              "deployment/kubernetes",
+              "deployment/docker",
+              "deployment/systemd",
+              "deployment/cloud",
+              "deployment/security"
+            ]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "faq",
+              "troubleshooting",
+              "acknowledgements"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Components",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "components/overview"
+            ]
+          },
+          {
+            "group": "Data Connectors",
+            "pages": [
+              "components/data-connectors/overview",
+              "components/data-connectors/postgres",
+              "components/data-connectors/mysql",
+              "components/data-connectors/s3",
+              "components/data-connectors/snowflake",
+              "components/data-connectors/databricks",
+              "components/data-connectors/dremio",
+              "components/data-connectors/clickhouse",
+              "components/data-connectors/all"
+            ]
+          },
+          {
+            "group": "Data Accelerators",
+            "pages": [
+              "components/data-accelerators/overview",
+              "components/data-accelerators/arrow",
+              "components/data-accelerators/duckdb",
+              "components/data-accelerators/sqlite",
+              "components/data-accelerators/postgres"
+            ]
+          },
+          {
+            "group": "Catalogs",
+            "pages": [
+              "components/catalogs/overview",
+              "components/catalogs/iceberg",
+              "components/catalogs/unity-catalog",
+              "components/catalogs/aws-glue"
+            ]
+          },
+          {
+            "group": "Embeddings & Models",
+            "pages": [
+              "components/embeddings/overview",
+              "components/models/overview",
+              "components/models/openai",
+              "components/models/anthropic",
+              "components/models/local"
+            ]
+          },
+          {
+            "group": "Other Components",
+            "pages": [
+              "components/secret-stores",
+              "components/tools",
+              "components/vectors",
+              "components/views",
+              "components/workers"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview"
+            ]
+          },
+          {
+            "group": "Query APIs",
+            "pages": [
+              "api/http",
+              "api/arrow-flight",
+              "api/arrow-flight-sql",
+              "api/jdbc",
+              "api/odbc",
+              "api/adbc"
+            ]
+          },
+          {
+            "group": "SQL Reference",
+            "pages": [
+              "reference/sql/overview",
+              "reference/sql/functions",
+              "reference/sql/operators",
+              "reference/sql/data-types"
+            ]
+          },
+          {
+            "group": "Spicepod Reference",
+            "pages": [
+              "reference/spicepod/overview",
+              "reference/spicepod/datasets",
+              "reference/spicepod/models",
+              "reference/spicepod/embeddings",
+              "reference/spicepod/catalogs"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "reference/configuration",
+              "reference/datatypes",
+              "reference/file-format",
+              "reference/memory",
+              "reference/performance-tuning",
+              "reference/system-requirements"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "SDKs & Tools",
+        "groups": [
+          {
+            "group": "Client SDKs",
+            "pages": [
+              "sdks/overview",
+              "sdks/python",
+              "sdks/javascript",
+              "sdks/golang",
+              "sdks/rust",
+              "sdks/java",
+              "sdks/dotnet"
+            ]
+          },
+          {
+            "group": "CLI",
+            "pages": [
+              "cli/overview",
+              "cli/reference",
+              "cli/tracing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Use Cases",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "use-cases/overview"
+            ]
+          },
+          {
+            "group": "AI Applications",
+            "pages": [
+              "use-cases/rag",
+              "use-cases/intelligent-applications",
+              "use-cases/ai-agents"
+            ]
+          },
+          {
+            "group": "Data Applications",
+            "pages": [
+              "use-cases/database-cdn",
+              "use-cases/query-mesh",
+              "use-cases/real-time-analytics",
+              "use-cases/bi-dashboards"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "SQL query federation across any database, data warehouse, or data lake",
+    "Data acceleration and materialization with Arrow, DuckDB, SQLite, and PostgreSQL engines",
+    "Vector, keyword, and full-text search with Tantivy-powered BM25",
+    "OpenAI-compatible APIs for LLM inference with local and hosted model support",
+    "Change Data Capture (CDC) for real-time data synchronization",
+    "Built-in embeddings and semantic search capabilities",
+    "Multiple query protocols: HTTP, Arrow Flight, JDBC, ODBC, ADBC",
+    "Iceberg Catalog and Unity Catalog support",
+    "Model Context Protocol (MCP) integration for AI agents"
+  ],
+  "publicApiSurface": [
+    "HTTP Query API",
+    "Arrow Flight API",
+    "Arrow Flight SQL API",
+    "JDBC Driver",
+    "ODBC Driver",
+    "ADBC Driver",
+    "OpenAI-compatible Chat Completions API",
+    "OpenAI-compatible Embeddings API",
+    "Iceberg Catalog REST API",
+    "MCP HTTP+SSE APIs",
+    "vector_search() UDTF",
+    "text_search() UDTF",
+    "spice CLI",
+    "Python SDK",
+    "JavaScript SDK",
+    "Go SDK",
+    "Rust SDK",
+    "Java SDK",
+    ".NET SDK"
+  ]
+}
